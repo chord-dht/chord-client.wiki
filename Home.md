@@ -33,4 +33,4 @@ After I read the article <a href="https://www.emilsit.net/blog/2009/on-implement
 
 But I soon found that the optimizations would be endless. Whatever updates you make, you are amusing yourself. Chord is no longer popular. Maybe the focus should be more on the core logic of Chord rather than optimizations.
 
-For enthusiasts and developers who are intrigued by the foundational logic of Chord, the core mechanics offer much to explore. Whether you're aiming to innovate or simply understand, the invitation is open to fork the project and delve into its intricacies.
+For enthusiasts and developers who are intrigued by the foundational logic of Chord, the core mechanics offer much to explore. Whether you're aiming to innovate or simply understand, feel free to fork the project!
