@@ -16,7 +16,7 @@ We only implemented the TON version, the simpler one.
 
 This is a reorganized work of <a href="https://github.com/chord-dht/chord-demo?tab=readme-ov-file">chord-dht/chord-demo</a> that I did with <a href="https://github.com/livefree965">@livefree965</a> and <a href="https://github.com/Amy0x90">@Amy0x90</a> for our <a href="https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/TDA596">Distributed Systems</a> course at Chalmers University of Technology.
 
-The highlight of this project is the visual interface and <a href="https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md">backup mechanism</a>.
+The highlight of this project is the visual interface and <a href="https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md">backup mechanism</a>. And it separates the <a href="https://github.com/chord-dht/chord-backend">back end</a> from the <a href="https://github.com/chord-dht/chord-frontend">front end</a> and extracts the <a href="https://github.com/chord-dht/chord-core">core</a>.
 
 ## Meaning
 
