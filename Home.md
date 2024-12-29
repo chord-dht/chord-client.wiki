@@ -22,10 +22,10 @@ This project is a reorganization of <a href="https://github.com/[chord-dht/chord
 
 The highlights of this project is the visual interface and <a href="https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md">[backup mechanism](https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md)</a>. And it separates the back end from the front end and extracts the core.
 
-- <a href="https://github.com/chord-dht/[chord-client](https://github.com/chord-dht/chord-client)">chord-client</a>: final client of chord
-- <a href="https://github.com/chord-dht/[chord-backend](https://github.com/chord-dht/chord-backend)">chord-backend</a>: client's back end
-- <a href="https://github.com/chord-dht/[chord-frontend](https://github.com/chord-dht/chord-frontend)">chord-frontend</a>: client's front end
-- <a href="https://github.com/chord-dht/[chord-core](https://github.com/chord-dht/chord-core)">chord-core</a>: chord core logic
+- <a href="https://github.com/chord-dht/[chord-client](https://github.com/chord-dht/chord-client)">chord-client</a>: final client of chord.
+- <a href="https://github.com/chord-dht/[chord-backend](https://github.com/chord-dht/chord-backend)">chord-backend</a>: providing a RESTful API interface for interacting with the local Chord node.
+- <a href="https://github.com/chord-dht/[chord-frontend](https://github.com/chord-dht/chord-frontend)">chord-frontend</a>: offering a frontend interface.
+- <a href="https://github.com/chord-dht/[chord-core](https://github.com/chord-dht/chord-core)">chord-core</a>: chord node core logic, used by `chord-backend`.
 - <a href="https://github.com/chord-dht/[chord-demo](https://github.com/chord-dht/chord-demo)">chord-demo</a>: origin lab repo, with some docs that might be useful: <a href="https://github.com/chord-dht/chord-demo/tree/main/doc">[doc in chord-demo](https://github.com/chord-dht/chord-demo/tree/main/doc)</a>
 
 ## Meaning
