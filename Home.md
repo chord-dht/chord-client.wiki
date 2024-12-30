@@ -20,7 +20,7 @@ We only implemented the TON version, which is the simpler one.
 
 This project is a reorganization of <a href="https://github.com/[chord-dht/chord-demo](https://github.com/chord-dht/chord-demo?tab=readme-ov-file)?tab=readme-ov-file">chord-dht/chord-demo</a> that I did with <a href="https://github.com/livefree965">[@livefree965](https://github.com/livefree965)</a> and <a href="https://github.com/Amy0x90">[@Amy0x90](https://github.com/Amy0x90)</a> for our <a href="https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/TDA596">[Distributed Systems](https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/TDA596)</a> course at Chalmers University of Technology.
 
-The highlights of this project is the visual interface and <a href="https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md">[backup mechanism](https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md)</a>. And it separates the back end from the front end and extracts the core.
+The highlights of this project are the visual interface and <a href="https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md">[backup mechanism](https://github.com/chord-dht/chord-demo/blob/main/doc/successors_backups.md)</a>. And it separates the back end from the front end and extracts the core.
 
 - <a href="https://github.com/chord-dht/[chord-client](https://github.com/chord-dht/chord-client)">chord-client</a>: final client of chord.
 - <a href="https://github.com/chord-dht/[chord-backend](https://github.com/chord-dht/chord-backend)">chord-backend</a>: providing a RESTful API interface for interacting with the local Chord node.
